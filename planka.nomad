@@ -57,7 +57,7 @@ job "planka" {
       driver = "docker"
 
       config {
-        image = "ghcr.io/plankanban/planka:latest"
+        image = "ghcr.io/plankanban/planka@sha256:ce9a46e1359f61fb3aa0fae618ec111d5b5e534fdb285bf6056fa17a94bcd004"
         ports = ["http"]
         volumes = [
           "/mnt/storage/planka/data:/app/public/user-avatars",
